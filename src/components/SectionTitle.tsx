@@ -1,0 +1,1 @@
+import Link from "next/link";export default function SectionTitle({title,subtitle,href="/books"}:{title:string;subtitle?:string;href?:string}){return <div className="section-title"><div><h2>{title}</h2>{subtitle&&<p>{subtitle}</p>}</div><Link href={href}>مشاهده همه ←</Link></div>}

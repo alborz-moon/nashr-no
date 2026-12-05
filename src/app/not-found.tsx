@@ -1,0 +1,1 @@
+import Link from "next/link";import {Button} from "@mui/material";export default function NotFound(){return <div className="container empty-state page-space"><h1>صفحه پیدا نشد</h1><p>نشانی موردنظر در نشر نو وجود ندارد.</p><Button component={Link} href="/" variant="contained">بازگشت به خانه</Button></div>}

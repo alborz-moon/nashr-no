@@ -1,0 +1,3 @@
+"use client";
+import { createTheme } from "@mui/material/styles";
+export const getTheme=(mode:"light"|"dark")=>createTheme({direction:"rtl",palette:{mode,primary:{main:"#172B4D"},secondary:{main:"#18A6A6"},warning:{main:"#F28C28"},background:{default:mode==="light"?"#F6F8FB":"#101827",paper:mode==="light"?"#FFFFFF":"#1B2738"}},typography:{fontFamily:"Vazirmatn, IRANSans, Tahoma, sans-serif",button:{fontWeight:700}},shape:{borderRadius:14},components:{MuiButton:{styleOverrides:{root:{borderRadius:11,textTransform:"none",paddingInline:20}}},MuiCard:{styleOverrides:{root:{borderRadius:18,boxShadow:"0 5px 24px rgba(20,40,70,.06)"}}}}});
